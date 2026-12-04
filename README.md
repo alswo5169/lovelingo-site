@@ -1,6 +1,6 @@
 # lovelingo.jmj-studio.com
 
-LoveLingo의 개인정보처리방침 · 이용약관 · 고객 지원 페이지예요(v11.57, 2026-10-16).
+Amolingo의 개인정보처리방침 · 이용약관 · 고객 지원 페이지예요(v11.57, 2026-10-16).
 
 - 운영자: Minjae Jeon · 문의: wmj5169@naver.com (주인 결정, 2026-10-16)
 - 주소
